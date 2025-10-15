@@ -31,7 +31,7 @@ Space complexity is a measure of the total memory an algorithm uses to run, base
 2. [c++ basic syntax](https://www.geeksforgeeks.org/cpp-basic-syntax/)
 3. [python basic syntax](https://www.tutorialspoint.com/python/python_basic_syntax.htm)
 
-## Functions and parameter passing
+### Functions and parameter passing
 Data can be sent to functions when they are called in order to perform operations. 
 
 [java](https://www.geeksforgeeks.org/java/parameter-passing-techniques-in-java-with-examples/)
